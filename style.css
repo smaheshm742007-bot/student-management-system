@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    padding: 30px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-container,
+.student-list {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+    color: #243b55;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#search {
+    margin-bottom: 20px;
+}
+
+.student-card {
+    background: #f8fafc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+}
+
+.student-card h3 {
+    color: #243b55;
+    margin-bottom: 8px;
+}
+
+.student-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.delete-btn {
+    background: #dc2626;
+    margin-top: 10px;
+    padding: 8px 15px;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+}
+/* Dashboard */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+    border-top: 4px solid #2563eb;
+}
+
+.dashboard-card h2 {
+    font-size: 30px;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.dashboard-card p {
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+/* Department-wise Student Count */
+
+.department-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.department-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f0f4f8;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.department-card h3 {
+    color: #243b55;
+}
+
+.department-card span {
+    background: #2563eb;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+/* Department Filter */
+
+#department-filter {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background: white;
+    cursor: pointer;
+    color: #243b55;
+}
+
+#department-filter:focus {
+    outline: 2px solid #2563eb;
+}
+/* Export Button */
+
+#export-btn {
+    background: #16a34a;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+#export-btn:hover {
+    background: #15803d;
+}
+/* Professional Student Profile Cards */
+
+.student-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.student-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #00000020;
+}
+
+.student-card h3 {
+    color: #1e3a8a;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.student-card p {
+    color: #555;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.student-card button {
+    margin: 6px 5px 0 0;
+}
+
+.student-card .delete-btn {
+    background: #dc2626;
+}
+
+.student-card .delete-btn:hover {
+    background: #b91c1c;
+}
+/* Dark Mode */
+
+body.dark-mode {
+    background: #111827;
+    color: #f9fafb;
+}
+
+body.dark-mode .container,
+body.dark-mode .dashboard-card,
+body.dark-mode .form-section,
+body.dark-mode .department-section,
+body.dark-mode .import-section,
+body.dark-mode .student-section,
+body.dark-mode .student-card {
+    background: #1f2937;
+    color: #f9fafb;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p {
+    color: #f9fafb;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #374151;
+    color: white;
+    border-color: #6b7280;
+}
+
+body.dark-mode .department-card {
+    background: #374151;
+}
+
+body.dark-mode .student-card {
+    border-left-color: #60a5fa;
+}
+
+body.dark-mode .student-card h3 {
+    color: #93c5fd;
+}

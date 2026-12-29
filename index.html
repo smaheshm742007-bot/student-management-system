@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+        <button type="button" id="theme-btn">
+    🌙 Dark Mode
+</button>
+        <p>Manage student records easily</p>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+
+            <div class="dashboard-card">
+                <h2 id="total-students">0</h2>
+                <p>Total Students</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2 id="total-departments">0</h2>
+                <p>Departments</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2 id="total-years">0</h2>
+                <p>Different Years</p>
+            </div>
+
+        </div>
+
+        <!-- Add Student -->
+        <div class="form-section">
+
+            <h2>Add Student</h2>
+
+            <form id="student-form">
+
+                <input
+                    type="text"
+                    id="student-name"
+                    placeholder="Student Name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="student-department"
+                    placeholder="Department (CSE, ECE, IT)"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="student-year"
+                    placeholder="Year (1st Year, 2nd Year)"
+                    required
+                >
+
+                <button type="submit">Add Student</button>
+
+            </form>
+
+        </div>
+
+        <!-- Department Count -->
+        <div class="department-section">
+
+            <h2>Department-wise Student Count</h2>
+
+            <div id="department-count"></div>
+
+        </div>
+
+        <!-- Export -->
+        <button type="button" id="export-btn">
+            Export Students
+        </button>
+
+        <!-- Import -->
+        <div class="import-section">
+
+            <h2>Import Students</h2>
+
+            <input
+                type="file"
+                id="import-file"
+                accept=".csv"
+            >
+
+            <button type="button" id="import-btn">
+                Import Students
+            </button>
+
+        </div>
+
+        <!-- Student List -->
+        <div class="student-section">
+
+            <h2>Student List</h2>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search student"
+            >
+            <button type="button" id="print-btn">
+    Print Student List
+</button>
+
+            <!-- Department Filter -->
+            <select id="department-filter">
+
+                <option value="all">All Departments</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="IT">IT</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+
+            </select>
+
+            <!-- Sort Students -->
+            <select id="sort-students">
+
+                <option value="default">Default Order</option>
+                <option value="az">Name A - Z</option>
+                <option value="za">Name Z - A</option>
+
+            </select>
+
+            <div id="student-container"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
